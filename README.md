@@ -41,11 +41,3 @@ sudo dpkg -i timeline-desktop-*.deb
 ## File Association
 
 Timeline Desktop registers the `.timeline` file extension. After installation, you can double-click any `.timeline` file to open it directly in the app.
-
-## Source Code
-
-The source code for Timeline Desktop is maintained in the [main repository](https://github.com/Tomoki-Sugihara/timeline).
-
-## License
-
-See the [main repository](https://github.com/Tomoki-Sugihara/timeline) for license information.
